@@ -46,6 +46,20 @@ src/
    npm install
    ```
 
+   **Important**: If you want to use full Tailwind CSS functionality, run:
+   ```bash
+   npm uninstall tailwindcss
+   npm install -D tailwindcss@latest postcss@latest autoprefixer@latest
+   npx tailwindcss init -p
+   ```
+   
+   Then update your `src/index.css` to include:
+   ```css
+   @tailwind base;
+   @tailwind components;
+   @tailwind utilities;
+   ```
+
 3. **Start the development server**
    ```bash
    npm start
@@ -128,7 +142,7 @@ This creates an optimized production build in the `build` folder.
 - **Intuitive navigation** with anchor links to different sections
 - **Progressive disclosure** of information to avoid overwhelming users
 
-## 🛠️ Technologies Used
+##  Technologies Used
 
 - **React.js**: Component-based JavaScript library
 - **Tailwind CSS**: Utility-first CSS framework
@@ -136,7 +150,7 @@ This creates an optimized production build in the `build` folder.
 - **CSS Grid & Flexbox**: Modern layout techniques
 - **SVG Icons**: Scalable vector graphics for crisp icons
 
-## 📱 Responsive Breakpoints
+## Responsive Breakpoints
 
 - **Mobile**: < 768px
 - **Tablet**: 768px - 1024px
@@ -144,7 +158,7 @@ This creates an optimized production build in the `build` folder.
 
 Each component is designed to look great and function perfectly across all devices.
 
-## 🚧 Future Enhancements
+##  Future Enhancements
 
 - Add dark mode toggle
 - Implement animations with Framer Motion
@@ -153,7 +167,7 @@ Each component is designed to look great and function perfectly across all devic
 - Add multi-language support
 - Implement user authentication
 
-## 📄 License
+##  License
 
 This project is created for educational and demonstration purposes.
 
